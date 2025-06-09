@@ -10,6 +10,7 @@ import subprocess
 import sys         
 # checks if the current package is installed or not
 import importlib.util  
+import os
 
 # List of required packages_installing for your out interface 
 packages_installing = ["opencv-python", "pyqt5", "pyqtgraph"]
@@ -23,5 +24,12 @@ for pkg in packages_installing:
         # Pip need to installed in your computer
         subprocess.check_call([sys.executable, "-m", "pip", "install", pkg])
 
+    # reference - Google, here we just finding main.py and running it 
+    # you can copy path from man.py if it don't recognise 
+    # So here just copy Path from main.py and place into this,like below it 
+    main_RunningFile = "/Users/pawandeepsingh/Desktop/multimodal-emotion-system/main.py"
+    main_path = os.path.join(os.path.dirname(__file__), "..", main_RunningFile)
+    main_path = os.path.abspath(main_path)
+
 # After it is done it automtically run the main.py where interface will be.
-subprocess.run([sys.executable, "main.py"])
+subprocess.run([sys.executable, main_path])
