@@ -27,6 +27,9 @@ This project runs using **Python 3.10**. Please follow the steps below depending
 1.  **Make sure Python 3.10 is installed**
 
    Check with:
-   ```bash
-2 if 
+   ```bash ###
+   
+python --version
+
+
 
