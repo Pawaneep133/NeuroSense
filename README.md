@@ -12,10 +12,21 @@ NeuroSense is interface that detects fatigue, stress, and emotional state using 
 - python --version
 - OS: Windows or macOS
 
-# bash for Mac and windows Users(Package which need to install)
+# Bash for Mac and windows Users(Package which need to install)
 pip install pyqt5
 pip install pyqtgraph
 pip install opencv-python
 pip install mediapipe
 
+## How to Run the NeuroSense interface 
+
+This project runs using **Python 3.10**. Please follow the steps below depending on your operating system.
+
+### For Windows Users
+
+1.  **Make sure Python 3.10 is installed**
+
+   Check with:
+   ```bash
+2 if 
 
