@@ -1,1 +1,21 @@
-# multimodal-emotion-system
+# Multimodal-emotion-system
+
+**BSc (Hons) Computer Science – Methods 4: Critical Interfaces for HCI**  
+Group Project Report – 2024/25
+
+## Project Overview
+NeuroSense is interface that detects fatigue, stress, and emotional state using hand gestures, eye tracking, and biometric sensor data. 
+
+## Requirements
+
+- **Python version**: 3.10.x (tested on 3.10.12)
+- python --version
+- OS: Windows or macOS
+
+# bash for Mac and windows Users(Package which need to install)
+pip install pyqt5
+pip install pyqtgraph
+pip install opencv-python
+pip install mediapipe
+
+
